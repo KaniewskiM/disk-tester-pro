@@ -1,0 +1,4 @@
+numpy>=1.24
+psutil>=5.9
+rich>=13.0
+WMI>=1.5.1; sys_platform == "win32"

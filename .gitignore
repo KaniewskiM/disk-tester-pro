@@ -1,0 +1,18 @@
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local test and disk-test output
+.test_artifacts/
+.disk_tester_cache/
+reports/
+raport_testu_dysku_*.txt
+raport_testu_dysku_*.json
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
